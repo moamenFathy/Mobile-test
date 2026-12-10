@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="auth_label">#333333</color>
+    <color name="auth_label2">#ADADAD</color>
+    <color name="no_account">#7C7D7E</color>
+    <color name="app_color">#00569D</color>
+    <color name="dark_grey">#222222</color>
+    <color name="gold">#FFD700</color>
+</resources>
